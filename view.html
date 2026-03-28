@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Records</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div id="loader"></div>
+
+<div class="container">
+
+<header>
+    <h1>Patient Records</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="add.html">Add Patient</a>
+    <a href="view.html">View Records</a>
+</nav>
+
+<main>
+
+    <div class="card">
+        <h3><i class="fas fa-search"></i> Search</h3>
+        <input type="text" id="search" placeholder="Search name..." onkeyup="searchPatient()">
+    </div>
+
+    <h2>Records</h2>
+    <ul id="recordList"></ul>
+
+</main>
+
+<footer>
+    <p>© 2026 Hospital Cloud System</p>
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
